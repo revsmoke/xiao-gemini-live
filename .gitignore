@@ -1,0 +1,30 @@
+# OS / Editor / Agent files
+.DS_Store
+*.swp
+.vscode/
+.idea/
+.claude/
+.gemini/
+
+# Local workflow & machine logs
+PLAN.md
+INSTALL_LOG.md
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Companion (Node / TypeScript)
+node_modules/
+companion/dist/
+coverage/
+*.log
+npm-debug.log*
+
+# Firmware (PlatformIO)
+.pio/
+firmware/.pio/
+
+# Runtime camera snapshots
+companion/snapshots/

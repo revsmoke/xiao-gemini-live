@@ -1,0 +1,24 @@
+{
+  "name": "xiao-gemini-live-companion",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Mac companion bridge & live HUD for Seeed Studio XIAO ESP32S3 Sense x Gemini Live API",
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "build": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "serialport": "^13.0.0",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
